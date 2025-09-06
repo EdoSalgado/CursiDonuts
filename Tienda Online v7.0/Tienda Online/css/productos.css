@@ -1,0 +1,138 @@
+/* --- ESTILOS GENERALES --- */
+body {
+  font-family: 'Fredoka One', sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+.cursilogo img {
+  width:50px;   /* Cambia el tamaño a tu gusto */
+  height: auto;   /* Mantiene la proporción */
+}
+
+h1, h2, h3 {
+  color: #ff4bc4;
+}
+
+a {
+  text-decoration: none;
+  color: #000000;
+}
+
+a:hover {
+  color: #ff4bc4; /* color a juego con la marca */
+  transition: 0.3s;
+}
+
+/* --- HEADER --- */
+header {
+  background: #ff4bc4;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+}
+
+header .logo {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  padding: 0;
+}
+
+nav ul li {
+  display: inline;
+}
+
+/* Centramos el UL del nav */
+nav {
+  flex: 1;                  /* nav ocupa el espacio disponible */
+  display: flex;
+  justify-content: center;  /* centra los <li> dentro */
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  padding: 0;
+  margin: 0;
+}
+
+.noticias-title {
+    text-align: center;
+    width: 100%; /* asegura que ocupe todo el contenedor */
+    margin: 30px auto;
+    font-weight: bold;
+    font-size: 24px;
+}
+
+
+/* --- PRODUCTOS --- */
+.productos {
+  padding: 30px;
+  text-align: center;
+}
+.productos h2 {
+  margin-bottom: 20px;
+  font-size: 24px;
+  color: #333;
+}
+/* Grid con 2 filas y 4 columnas */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 columnas iguales */
+  grid-template-rows: repeat(2, auto);   /* 2 filas */
+  gap: 20px; /* espacio entre productos */
+}
+
+
+/* Estilo de cada tarjeta de producto */
+.producto {
+  background: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 15px;
+  text-align: center;
+  transition: transform 0.2s;
+}
+
+.producto img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+
+.producto h3 {
+  margin: 10px 0;
+  font-size: 18px;
+  color: #222;
+}
+
+.producto p {
+  color: #555;
+  font-weight: bold;
+}
+
+.producto button {
+  background: #0077cc;
+  color: #fff;
+  border: none;
+  padding: 10px 15px;
+  margin-top: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.producto button:hover {
+  background: #005fa3;
+}
+

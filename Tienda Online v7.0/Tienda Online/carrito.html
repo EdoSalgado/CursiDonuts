@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tienda Online - Carrito</title>
+  <link rel="stylesheet" href="css/carrito.css">
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <div class="cursilogo">
+      <img src="img/CursiDonuts.png" alt="Logo Tienda Online">
+    </div>
+    <nav>
+      <ul>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="productos.html">Productos</a></li>
+        <li><a href="notas.html">Noticias</a></li>
+        <li><a href="blog.html">Nosotros</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+    <div class="acciones">
+      <a href="login.html">Iniciar sesión</a> |
+      <a href="registro.html">Registrar usuario</a>
+      <a href="carrito.html">🛒 (<span id="contador-carrito">0</span>)</a>
+    </div>
+  </header>
+
+  <main class="carrito-contenedor">
+    <!-- Lista de productos -->
+    <div class="carrito-lista" id="lista-carrito">
+      <p class="text-muted">Tus productos aparecerán aquí.</p>
+    </div>
+
+    <!-- Resumen del pedido -->
+    <aside class="carrito-resumen">
+      <h5>TOTAL: <span class="total">$0</span></h5>
+      <hr>
+      <input type="text" id="codigo-descuento" placeholder="Ingrese el cupón de descuento">
+      <button id="aplicar-descuento" class="btn-filtro">APLICAR</button>
+      <p id="mensaje-descuento"></p>
+      <button id="pagar-carrito" class="btn-filtro">PAGAR</button>
+      <button id="ver-seguimiento" class="btn-filtro" style="display:none;">Ver seguimiento del pedido</button>
+    </aside>
+  </main>
+
+  <script src="js/carrito.js"></script>
+  <script>
+    // Botón PAGAR guarda pedido y muestra botón de seguimiento
+    document.getElementById("pagar-carrito").addEventListener("click", () => {
+      const carrito = JSON.parse(localStorage.getItem("carrito")) || [];
+      if(carrito.length === 0){
+        alert("El carrito está vacío");
+        return;
+      }
+
+      // Guardar pedido en localStorage
+      localStorage.setItem("pedido", JSON.stringify({
+        fecha: new Date(),
+        carrito: carrito
+      }));
+
+      // Mostrar botón de seguimiento
+      document.getElementById("ver-seguimiento").style.display = "block";
+
+      alert("¡Pedido realizado! Ahora puedes ver el seguimiento.");
+    });
+
+    // Botón de seguimiento
+    document.getElementById("ver-seguimiento").addEventListener("click", () => {
+      window.location.href = "seguimiento.html";
+    });
+  </script>
+</body>
+</html>

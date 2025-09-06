@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tienda Online</title>
+  <!-- Enlace a la hoja de estilos externa -->
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- HEADER con logo, menú de navegación y carrito -->
+<header>
+  <div class="cursilogo">
+    <img src="img/CursiDonuts.png" alt="Logo Tienda Online">
+  </div>
+  <nav>
+    <ul>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="productos.html">Productos</a></li>
+      <li><a href="notas.html">Noticias</a></li>
+      <li><a href="blog.html">Nosotros</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+  </nav>
+  <div class="acciones">
+    <a href="login.html">Iniciar sesión</a> |
+    <a href="registro.html">Registrar usuario</a>
+    <a href="carrito.html">🛒 (0)</a>
+  </div>
+</header>
+
+  <!-- Formulario de Contacto -->
+  <main>
+    <div class="formulario">
+      <h2>Formulario de Contactos</h2>
+      <form>
+        <label for="nombre">Nombre completo</label>
+        <input type="text" id="nombre" name="nombre" required>
+
+        <label for="correo">Correo</label>
+        <input type="email" id="correo" name="correo" required>
+
+        <label for="comentario">Comentario</label>
+        <textarea id="comentario" name="comentario" rows="4"></textarea>
+
+        <button type="submit">Enviar Mensaje</button>
+      </form>
+    </div>
+  </main>
+  <script src="js/contacto.js"></script>
+
+     <!-- NEWSLETTER -->
+  <footer>
+    <form id="newsletter">
+      <label for="email">Suscríbete a nuestro newsletter:</label>
+    </form>
+    <p>&copy; 2025 Tienda Online | Todos los derechos reservados</p>
+  </footer>
+</body>
+</html>
+

@@ -1,0 +1,181 @@
+/* --- ESTILOS GENERALES --- */
+body {
+  font-family: 'Fredoka One', sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+.cursilogo img {
+  width:50px;   /* Cambia el tamaño a tu gusto */
+  height: auto;   /* Mantiene la proporción */
+}
+
+h1, h2, h3 {
+  color: #ff4bc4;
+}
+
+a {
+  text-decoration: none;
+  color: #000000;
+}
+
+a:hover {
+  color: #ff4bc4; /* color a juego con la marca */
+  transition: 0.3s;
+}
+
+/* --- HEADER --- */
+header {
+  background: #ff4bc4;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+}
+
+header .logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+nav {
+  flex: 1;  /* esto obliga a que el nav ocupe todo el espacio entre logo y derecha */
+  display: flex;
+  justify-content: center; /* centra los enlaces */
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  padding: 0;
+  margin: 0;
+}
+
+nav ul li {
+  display: inline;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-weight: bold;
+}
+
+.header-right a {
+  color: #000;
+  text-decoration: none;
+}
+
+.header-right a:hover {
+  color: #fff;
+  transition: 0.3s;
+}
+
+.header-right .carrito {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+
+/* --- NOTICIA --- */
+main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.noticia {
+  width: 750px;
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  padding: 40px 30px;
+  text-align: center;
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+.noticia h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+  color: #ff4bc4;
+}
+
+.noticia .fecha {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.noticia .banner {
+  width: 100%;
+  border-radius: 15px;
+  margin-bottom: 20px;
+}
+
+.noticia p {
+  font-size: 16px;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.noticia .oferta {
+  color: #e63cae;
+  font-weight: bold;
+}
+
+.lista {
+  text-align: left;
+  margin: 20px 0;
+  padding-left: 20px;
+}
+
+.lista li {
+  margin-bottom: 8px;
+  font-size: 15px;
+}
+
+.boton {
+  display: inline-block;
+  padding: 14px 20px;
+  background: #ff4bc4;
+  border-radius: 25px;
+  color: #fff;
+  font-weight: bold;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.boton:hover {
+  background: #e63cae;
+  transform: scale(1.05);
+}
+
+#imagen {
+  width: 400px;      /* Ajusta el tamaño a tu gusto */
+  height: auto;      /* Mantiene la proporción */
+  border-radius: 15px; /* Opcional, esquinas redondeadas */
+  display: block;
+  margin: 20px auto; /* Centra la imagen */
+}
+
+
+/* Animación */
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(-20px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+/* --- FOOTER --- */
+footer {
+  background: #ff4bc4;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}
+

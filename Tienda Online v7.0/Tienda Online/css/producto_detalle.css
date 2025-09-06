@@ -1,0 +1,222 @@
+/* --- ESTILOS GENERALES --- */
+body {
+  font-family: 'Fredoka One', sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+.cursilogo img {
+  width:50px;
+  height: auto;
+}
+
+h1, h2, h3 {
+  color: #000000;
+}
+
+a {
+  text-decoration: none;
+  color: #000000;
+}
+
+a:hover {
+  color: #ff4bc4;
+  transition: 0.3s;
+}
+
+/* --- HEADER --- */
+header {
+  background: #ff4bc4;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+}
+
+header .logo {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  padding: 0;
+}
+
+nav ul li {
+  display: inline;
+}
+
+/* Breadcrumb */
+.breadcrumb {
+  margin: 20px;
+  font-size: 14px;
+}
+.breadcrumb a {
+  color: #0077cc;
+  text-decoration: none;
+}
+.breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+/* Layout del detalle */
+.detalle-producto {
+  display: flex;
+  justify-content: space-around;
+  gap: 40px;
+  padding: 40px;
+}
+
+.galeria {
+  flex: 1;
+}
+
+.imagen-principal {
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.imagen-principal img {
+  width: 100%;
+  height: auto;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+}
+
+.miniaturas {
+  margin-top: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+.miniaturas img {
+  width: 80px;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  margin-right: 5px;
+  cursor: pointer;
+  border-radius: 5px;
+  border: 2px solid transparent;
+  transition: border 0.3s;
+}
+
+.miniaturas img.active {
+  border-color: #ff69b4;
+}
+
+/* Info del producto */
+.info-producto {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  position: relative;
+}
+
+.info-producto h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.info-producto .precio {
+  font-size: 24px;
+  font-weight: bold;
+  color: #ff4bc4;
+}
+
+.info-producto .descripcion {
+  margin: 20px 0;
+  color: #444;
+}
+
+.info-producto label {
+  display: block;
+  margin: 10px 0 5px;
+}
+
+.info-producto input {
+  width: 70px;
+  padding: 5px;
+  margin-bottom: 20px;
+}
+
+/* --- Campo de mensaje sticky --- */
+#mensaje-cliente {
+  width: 100%;
+  min-height: 80px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  resize: vertical;
+  position: sticky;
+  top: 20px;
+  background-color: #fff;
+  z-index: 10;
+}
+
+/* Botón gradiente */
+.btn-gradiente {
+  display: block;
+  background: linear-gradient(90deg, #ff4bc4, #ff8c42);
+  border: none;
+  padding: 12px 20px;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: bold;
+  color: white;
+  cursor: pointer;
+  transition: transform 0.3s, box-shadow 0.3s;
+  margin-top: 10px;
+  text-align: center;
+}
+
+.btn-gradiente:hover {
+  transform: scale(1.05);
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.3);
+}
+
+/* Productos relacionados */
+.relacionados {
+  padding: 30px;
+  background: #f9f9f9;
+}
+
+.relacionados h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.grid-relacionados {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.producto-rel {
+  text-align: center;
+}
+
+.producto-rel img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+}
+
+.producto-rel p {
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+/* Footer */
+footer {
+  background: #ff4bc4;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}

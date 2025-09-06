@@ -1,0 +1,135 @@
+/* --- ESTILOS GENERALES --- */
+body {
+  font-family: 'Fredoka One', sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+.cursilogo img {
+  width:50px;   /* Cambia el tamaño a tu gusto */
+  height: auto;   /* Mantiene la proporción */
+}
+
+h1, h2, h3 {
+  color: #ff4bc4;
+}
+
+a {
+  text-decoration: none;
+  color: #000000;
+}
+
+a:hover {
+  color: #ff4bc4; /* color a juego con la marca */
+  transition: 0.3s;
+}
+
+/* --- HEADER --- */
+header {
+  background: #ff4bc4;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+}
+
+header .logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+nav {
+  flex: 1;  /* esto obliga a que el nav ocupe todo el espacio entre logo y derecha */
+  display: flex;
+  justify-content: center; /* centra los enlaces */
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  padding: 0;
+  margin: 0;
+}
+
+nav ul li {
+  display: inline;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-weight: bold;
+}
+
+.header-right a {
+  color: #000;
+  text-decoration: none;
+}
+
+.header-right a:hover {
+  color: #fff;
+  transition: 0.3s;
+}
+
+.header-right .carrito {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.descripcion {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.descripcion h2 {
+  font-size: 32px;
+  color: #ff4bc4;
+  margin-bottom: 20px;
+}
+
+.caja-info {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  margin-top: 20px;
+}
+
+.caja-info img {
+  width: 350px;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.caja-info .texto {
+  text-align: left;
+  flex: 1;
+}
+
+.caja-info h3 {
+  color: #ff4bc4;
+  margin-top: 20px;
+}
+
+.caja-info ul {
+  list-style: none;
+  padding: 0;
+}
+
+.caja-info ul li {
+  margin-bottom: 8px;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #ff4bc4;
+  color: rgb(255, 255, 255);
+  margin-top: 40px;
+}

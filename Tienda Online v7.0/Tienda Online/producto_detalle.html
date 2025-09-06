@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detalle Producto</title>
+  <link rel="stylesheet" href="css/producto_detalle.css">
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="cursilogo">
+      <img src="img/CursiDonuts.png" alt="Logo Tienda Online">
+    </div>
+    <nav>
+      <ul>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="productos.html">Productos</a></li>
+        <li><a href="notas.html">Noticias</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+    <div class="acciones">
+      <a href="login.html">Iniciar sesión</a> |
+      <a href="registro.html">Registrar usuario</a>
+      <a href="carrito.html">🛒 (0)</a>
+    </div>
+  </header>
+
+  <!-- Breadcrumb opcional -->
+  <div class="breadcrumb">
+    <a href="productos.html">Productos</a> &gt; <span id="breadcrumb-nombre">Producto</span>
+  </div>
+
+  <!-- Contenido principal -->
+  <main class="detalle-producto">
+    <div class="galeria">
+      <div class="imagen-principal">
+        <img src="" alt="Producto">
+      </div>
+      <div class="miniaturas"></div>
+    </div>
+
+    <div class="info-producto">
+      <h1></h1>
+      <span class="precio"></span>
+      <p class="descripcion"></p>
+
+      <label for="cantidad">Cantidad</label>
+      <input type="number" id="cantidad" min="1" value="1">
+
+      <label for="mensaje-cliente">Mensaje para el producto (opcional)</label>
+      <textarea id="mensaje-cliente" placeholder="Ej: Feliz cumpleaños, sin nueces..."></textarea>
+
+      <button class="btn-gradiente btn-carrito">Añadir al carrito</button>
+    </div>
+  </main>
+
+  <!-- Productos relacionados -->
+  <section class="relacionados">
+    <h2>Productos relacionados</h2>
+    <div class="grid-relacionados">
+      <div class="producto-rel">
+        <img src="img/producto rela.PNG" alt="Relacionado 1">
+        <p>Producto Relacionado</p>
+      </div>
+      <div class="producto-rel">
+        <img src="img/product rel 2.PNG" alt="Relacionado 2">
+        <p>Producto Relacionado</p>
+      </div>
+      <div class="producto-rel">
+        <img src="img/product rel 3.PNG" alt="Relacionado 3">
+        <p>Producto Relacionado</p>
+      </div>
+      <div class="producto-rel">
+        <img src="img/product rel 4.PNG" alt="Relacionado 4">
+        <p>Producto Relacionado</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <form id="newsletter">
+      <label for="email">Suscríbete a nuestro newsletter:</label>
+      <input type="email" id="email" placeholder="Tu email">
+      <button type="submit" class="btn-gradiente">Suscribirse</button>
+    </form>
+    <p>&copy; 2025 Tienda Online | Todos los derechos reservados</p>
+  </footer>
+
+  <!-- JS externo -->
+  <script src="js/detalleproductos.js"></script>
+</body>
+</html>

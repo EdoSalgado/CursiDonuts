@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seguimiento de Pedido - Cursi Donuts</title>
+  <link rel="stylesheet" href="css/seguimiento.css">
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <div class="cursilogo">
+      <img src="img/CursiDonuts.png" alt="Logo Tienda Online">
+    </div>
+    <nav>
+      <ul>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="productos.html">Productos</a></li>
+        <li><a href="notas.html">Noticias</a></li>
+        <li><a href="blog.html">Nosotros</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+    <div class="acciones">
+      <a href="login.html">Iniciar sesión</a> |
+      <a href="registro.html">Registrar usuario</a>
+      <a href="carrito.html">🛒 (<span id="contador-carrito">0</span>)</a>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- Seguimiento del pedido -->
+    <section class="seguimiento-pedido">
+      <h2>Seguimiento de Pedido</h2>
+      <div class="pedido-info">
+        <p><strong>Número de pedido:</strong> <span id="numero-pedido"></span></p>
+        <p><strong>Cliente:</strong> <span id="nombre-cliente"></span></p>
+        <p><strong>Total:</strong> <span id="total-pedido">$0</span></p>
+      </div>
+
+      <div class="pedido-estados">
+        <h3>Estado del pedido</h3>
+        <ul>
+          <li class="estado activo" data-index="0">Pedido recibido ✅</li>
+          <li class="estado" data-index="1">En preparación 🥣</li>
+          <li class="estado" data-index="2">Enviado 🚚</li>
+          <li class="estado" data-index="3">Entregado 📦</li>
+        </ul>
+      </div>
+
+      <div class="notificaciones">
+        <p>Recibir actualizaciones por: 
+          <input type="checkbox" id="correo" checked> Correo
+          <input type="checkbox" id="sms"> SMS
+        </p>
+      </div>
+
+      <button class="btn-descargar">Descargar Boleta PDF</button>
+    </section>
+
+    <!-- Gestión de envíos -->
+    <section class="gestion-envios">
+      <h2>Gestión de Envíos</h2>
+      <div class="seleccion-envio">
+        <label for="fecha-entrega">Fecha de entrega preferida:</label>
+        <input type="date" id="fecha-entrega">
+
+        <label for="horario-entrega">Franja horaria:</label>
+        <select id="horario-entrega">
+          <option value="9-12">09:00 - 12:00</option>
+          <option value="12-15">12:00 - 15:00</option>
+          <option value="15-18">15:00 - 18:00</option>
+          <option value="18-21">18:00 - 21:00</option>
+        </select>
+      </div>
+
+      <div class="tracking-envio">
+        <h3>Seguimiento del paquete</h3>
+        <p>Última ubicación: <span id="ubicacion">Centro de distribución</span></p>
+        <progress id="progreso-envio" value="25" max="100"></progress>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="js/seguimiento.js"></script>
+</body>
+</html>

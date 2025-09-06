@@ -1,0 +1,190 @@
+/* --- ESTILOS GENERALES --- */
+body {
+  font-family: 'Fredoka One', sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+.cursilogo img {
+  width:50px;   /* Cambia el tamaño a tu gusto */
+  height: auto;   /* Mantiene la proporción */
+}
+
+h1, h2, h3 {
+  color: #ff4bc4;
+}
+
+a {
+  text-decoration: none;
+  color: #000000;
+}
+
+a:hover {
+  color: #ff4bc4; /* color a juego con la marca */
+  transition: 0.3s;
+}
+
+/* --- HEADER --- */
+header {
+  background: #ff4bc4;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+}
+
+header .logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+nav {
+  flex: 1;  /* esto obliga a que el nav ocupe todo el espacio entre logo y derecha */
+  display: flex;
+  justify-content: center; /* centra los enlaces */
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  padding: 0;
+  margin: 0;
+}
+
+nav ul li {
+  display: inline;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-weight: bold;
+}
+
+.header-right a {
+  color: #000;
+  text-decoration: none;
+}
+
+.header-right a:hover {
+  color: #fff;
+  transition: 0.3s;
+}
+
+.header-right .carrito {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+
+.acciones a:hover {
+  color: #ff4bc4;
+}
+
+/* --- MAIN --- */
+main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center; /* Centrado vertical y horizontal */
+  padding: 40px 20px;
+}
+
+/* --- LOGIN BOX --- */
+/* --- LOGIN BOX --- */
+.login-box {
+  width: 400px;
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  padding: 40px 30px;
+  text-align: center; /* Esto centra el texto dentro */
+  margin: 20px auto;
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+.login-box h3 {
+  font-size: 26px;
+  margin-bottom: 30px;
+  color: #ff4bc4;
+  font-weight: bold;
+  text-align: center; /* Centra el título */
+}
+
+/* Inputs más bonitos */
+.login-box input {
+  width: 100%;
+  padding: 14px 15px;
+  margin-bottom: 20px;
+  border: 2px solid #eee;
+  border-radius: 25px;
+  font-size: 15px;
+  outline: none;
+  background: #fafafa;
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+}
+
+.login-box input::placeholder {
+  color: #aaa;
+  font-size: 14px;
+}
+
+.login-box input:focus {
+  border-color: #ff4bc4;
+  background: #fff;
+  box-shadow: 0 0 8px rgba(255, 75, 196, 0.3);
+}
+
+/* Botón estilo pill */
+.login-box button {
+  width: 100%;
+  padding: 14px;
+  background: #ff4bc4;
+  border: none;
+  color: #fff;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-box button:hover {
+  background: #e63cae;
+  transform: scale(1.02);
+}
+
+/* Extra links */
+.login-box .extra-links {
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+.login-box .extra-links a {
+  color: #0073e6;
+  font-weight: bold;
+}
+
+.login-box .extra-links a:hover {
+  text-decoration: underline;
+}
+
+/* --- FOOTER --- */
+footer {
+  background: #ff4bc4;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}
+
+/* --- ANIMACIÓN --- */
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(-20px);}
+  to {opacity: 1; transform: translateY(0);}
+}

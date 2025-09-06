@@ -1,0 +1,287 @@
+/* --- ESTILOS GENERALES --- */
+body {
+  font-family: 'Fredoka One', sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+.cursilogo img {
+  width:50px;   /* Cambia el tamaño a tu gusto */
+  height: auto;   /* Mantiene la proporción */
+}
+
+h1, h2, h3 {
+  color: #ff4bc4;
+}
+
+a {
+  text-decoration: none;
+  color: #000000;
+}
+
+
+a:hover {
+  color: #ff4bc4; /* color a juego con la marca */
+  transition: 0.3s;
+}
+
+/* --- HEADER --- */
+header {
+  background: #ff4bc4;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+}
+
+header .logo {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  padding: 0;
+}
+
+nav ul li {
+  display: inline;
+}
+
+/* --- HERO --- */
+.hero {
+  margin-top: 25px;
+  position: relative; /* importante para posicionar el texto dentro */
+  width: 100%;
+  height: 50vh; /* altura casi de pantalla, ajusta a gusto */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* hace que la imagen cubra todo el espacio sin deformarse */
+}
+.texto-hero {
+  background: rgba(94, 79, 79, 0.4); /* fondo oscuro semitransparente */
+  padding: 20px 30px;
+  border-radius: 10px;
+  position: absolute; /* se superpone a la imagen */
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: white;
+  text-shadow: 2px 2px 5px rgba(255, 255, 255, 0.7);
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: #fff;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  color: #f1f1f1;
+}
+
+.hero .btn {
+  background: linear-gradient(90deg, #ff4bc4, #ff8c42); 
+  border: none;
+  padding: 14px 28px;
+  font-size: 1rem;
+  border-radius: 30px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.hero .btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.3);
+}
+
+
+/* --- PRODUCTOS --- */
+.productos {
+  padding: 30px;
+  text-align: center;
+}
+.productos h2 {
+  margin-bottom: 20px;
+  font-size: 24px;
+  color: #333;
+}
+/* Grid con 2 filas y 4 columnas */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 columnas iguales */
+  grid-template-rows: repeat(2, auto);   /* 2 filas */
+  gap: 20px; /* espacio entre productos */
+}
+
+
+/* Estilo de cada tarjeta de producto */
+.producto {
+  background: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 15px;
+  text-align: center;
+  transition: transform 0.2s;
+}
+
+.producto img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+
+.producto h3 {
+  margin: 10px 0;
+  font-size: 18px;
+  color: #222;
+}
+
+.producto p {
+  color: #555;
+  font-weight: bold;
+}
+
+/* --- FORMULARIO --- */
+.formulario {
+  max-width: 400px;
+  margin: 30px auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+  background: #fafafa;
+  border-radius: 8px;
+}
+
+.formulario label {
+  display: block;
+  margin-top: 10px;
+}
+
+.formulario input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+}
+
+.formulario button {
+  margin-top: 15px;
+  width: 100%;
+  padding: 10px;
+  background: #0077cc;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+
+.error {
+  color: red;
+  font-size: 12px;
+}
+
+/* --- FOOTER --- */
+footer {
+  background: #ff4bc4;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}
+
+.contenido {
+  display: grid;
+  grid-template-columns: 3fr 1fr; /* Productos a la izquierda 3/4, filtros 1/4 */
+  gap: 30px;
+  margin: 20px;
+}
+
+.filtros {
+  background: #fdf0f6; 
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  position: sticky;
+  top: 20px; /* Para que quede visible al hacer scroll */
+}
+
+.filtros h2 {
+  font-size: 20px;
+  margin-bottom: 15px;
+  color: #ff4bc4; /* Coincide con tu marca */
+}
+
+.filtros label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+  color: #222;
+}
+
+.filtros select,
+.filtros button {
+  width: 100%;
+  margin-top: 5px;
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #bbb;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+
+@media (max-width: 900px) {
+  .contenido {
+    grid-template-columns: 1fr; /* Una columna */
+  }
+  
+  .filtros {
+    position: relative;
+    top: auto;
+    margin-bottom: 20px;
+  }
+}
+
+#aplicar-filtros {
+  background: linear-gradient(90deg, #ff4bc4, #ff8c42); 
+  border: none;
+  padding: 14px 28px;
+  font-size: 1rem;
+  border-radius: 30px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  color: white;
+}
+
+#aplicar-filtros:hover {
+  transform: scale(1.05);
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.3);
+}
+
+.btn-gradiente {
+  background: linear-gradient(90deg, #ff4bc4, #ff8c42); 
+  border: none;
+  padding: 14px 28px;
+  font-size: 1rem;
+  border-radius: 30px;
+  font-weight: bold;
+  cursor: pointer;
+  color: white;
+  transition: 0.3s;
+}
+
+.btn-gradiente:hover {
+  transform: scale(1.05);
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.3);
+}
+
